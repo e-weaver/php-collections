@@ -1,6 +1,6 @@
 # PHP Collections
 
-A lightweight, standalone PHP package that brings fluent array manipulation without dragging in a massive framework. If you love Laravel Collections but are working in vanilla PHP, WordPress, or a micro-framework, this is for you.
+Ditch clunky `array_*` functions. A standalone, lightweight PHP Collections library providing map, filter, reduce, and more without massive frameworks. If you love Laravel Collections but are working in vanilla PHP, WordPress, or a micro-framework, this is for you!
 
 ## Features
 - Completely Immutable: Operations like `map()` or `filter()` return a fresh `Collection` instance so your original data remains untouched.
